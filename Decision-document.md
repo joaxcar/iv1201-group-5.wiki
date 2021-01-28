@@ -1,0 +1,40 @@
+# Architectural decisions for project
+
+## Document description
+
+This document is intended to contain all architectural decision made in relation to the booking system application. It is to be considered a living document and might at any time be revisited. Any decision described here should be considered taken. 
+
+## Decision process
+Steps that should be taken prior to a decision
+
+* Define the scope and boundary of the subject
+* Research alternatives
+* Weight pros and cons
+* Make a decision in consensus with the whole group
+* Document the decisions taken in this document
+    * What does it solve
+    * How is it solved
+    * Arguments
+    * Instructions
+
+## Decisions
+
+### Documents and documentation
+
+We keep all documentation directly concerning the project in the project GitHub project. Either in the codebase or in the project Wiki. The goal is to keep all relevant information in the same place to ease transfer of the project to other developers. The current group will store temporary documents in a Google Drive folder. Drive makes it easier to collaborate (in parallel) and is a known and previously used tool for all group members.
+
+### Language
+
+Everything in the GitHub repo should be in English. Code, PRs, reviews, discussions and documentation. This is to stay with praxis in the field as well as ease of transfer or integration with other teams. Communication, meetings, discussions and temporary documents are allowed to use other languages suited for the concerned parties.
+
+### Communication
+
+__Text:__ Discord is used for day to day communication. It is known by all members of the group. It also helps with storing chat logs between meetings. Chat logs are not to be considered an asset directly connected to teh project and are not needed to store for future reference. The chat application used by the group can thus eaasely be changed.
+
+__Video:__ Video meetings are held in Discord with Zoom as backup.
+
+
+### Code
+
+#### Storage
+We keep the source code on GitHub. It is well a known tool and also known by all members of the group. It is part of the course description.
