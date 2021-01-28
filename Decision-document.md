@@ -2,7 +2,7 @@
 
 ## Document description
 
-This document is intended to contain all architectural decision made in relation to the booking system application. It is to be considered a living document and might at any time be revisited. Any decision described here should be considered taken. 
+This document is intended to contain all architectural decision made in relation to the recruitment system application. It is to be considered a living document and might at any time be revisited. Any decision described here should be considered taken. 
 
 ## Decision process
 Steps that should be taken prior to a decision
@@ -29,7 +29,7 @@ Everything in the GitHub repo should be in English. Code, PRs, reviews, discussi
 
 ### Communication
 
-__Text:__ Discord is used for day to day communication. It is known by all members of the group. It also helps with storing chat logs between meetings. Chat logs are not to be considered an asset directly connected to teh project and are not needed to store for future reference. The chat application used by the group can thus eaasely be changed.
+__Text:__ Discord is used for day to day communication. It is known by all members of the group. It also helps with storing chat logs between meetings. Chat logs are not to be considered an asset directly connected to the project and are not needed to store for future reference. The chat application used by the group can thus easily be changed.
 
 __Video:__ Video meetings are held in Discord with Zoom as backup.
 
