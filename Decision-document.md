@@ -41,9 +41,11 @@ __Backend:__ The framework used is Spring boot webMVC  because the groups existi
 
 __Deployment:__ The app will be deployed on Azure. This is because Azure is an established cloud service provider with generous free options(through github education you get $100 to spend in a year) and the groups existing knowledge.  
 
-### Code Architecture
+### Progran Architecture
 
+__Client side rendering(CSR):__ The app will be built using CSR. This is because the groups prior knowledge, and to get a more responsive site while browsing applications. It is also to reduce load on the cloud service, because the low capacity of the free options we use.
 
+__REST API:__ The 
 
 ### Code
 
