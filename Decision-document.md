@@ -49,9 +49,6 @@ __REST API:__ The backend serves data to/from the database through a REST-API. T
 
 ### Code
 
-__Standards:__ What are our standards?
-
-
 #### Storage
 We keep the source code on GitHub. It is well a known tool and also known by all members of the group. It is part of the course description.
 
