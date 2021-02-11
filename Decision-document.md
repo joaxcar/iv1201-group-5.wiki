@@ -35,13 +35,15 @@ __Video:__ Video meetings are held in Discord with Zoom as backup.
 
 ### Technology
 
-__Frontend:__
+__Frontend:__ The framework used is React.js using regular Javascript. This is the framework the group has most existing knowledge in.
 
-__Backend:__
+__Backend:__ The framework used is Spring boot webMVC  because the groups existing knowledge, and it being a proven reliable technology. The database is  h2 temporarily until a real deployment environment is established. Spring data JPA is used to connect the Spring app to the database, because of the groups existing knowledge of the library. The lombok and modelmapper libraries are used to reduce boiler plate code. Eclipse is used as IDE because it's open source and free, it's got official tools for the spring framework and the groups existing knowledge. Maven is used as build tool because it's ease of use and the groups existing knowledge.
 
-__Cloud:__
+__Deployment:__ The app will be deployed on Azure. This is because Azure is an established cloud service provider with generous free options(through github education you get $100 to spend in a year) and the groups existing knowledge.  
 
-### Code structure
+### Code Architecture
+
+
 
 ### Code
 
