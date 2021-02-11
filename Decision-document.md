@@ -33,6 +33,15 @@ __Text:__ Discord is used for day to day communication. It is known by all membe
 
 __Video:__ Video meetings are held in Discord with Zoom as backup.
 
+### Technology
+
+__Frontend:__
+
+__Backend:__
+
+__Cloud:__
+
+### Code structure
 
 ### Code
 
