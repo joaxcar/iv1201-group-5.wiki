@@ -38,3 +38,16 @@ __Video:__ Video meetings are held in Discord with Zoom as backup.
 
 #### Storage
 We keep the source code on GitHub. It is well a known tool and also known by all members of the group. It is part of the course description.
+
+### Input validation
+
+#### Client side
+Client side validation of user input should be done with the validation library React Hook Form and yup should be used as schema builder. There are many other alternatives to form validation libraries, but this combination is chosen for it's percieved ease of use.
+
+### Frontend
+
+#### Stateful components
+We will use hooks to build stateful components in the React frontend. It is recommended from the creators of React to use hooks instead of classes in new components. We are building the whole application from scratch.
+
+#### Component library
+We use the component library Material-UI for building the React frontend. It comes with a CSS reset that helps with cross-browser compatability and the components are also cross-browser compatible. It is well documented and easy to use.
