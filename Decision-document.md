@@ -41,7 +41,7 @@ __Backend:__ The framework used is Spring boot webMVC  because the groups existi
 
 __Deployment:__ The app will be deployed on Azure. This is because Azure is an established cloud service provider with generous free options(through github education you get $100 to spend in a year) and the groups existing knowledge.  
 
-### Progran Architecture
+### Program Architecture
 
 __Client side rendering(CSR):__ The app will be built using CSR. This is because the groups prior knowledge, and to get a more responsive site while browsing applications. It is also to reduce load on the cloud service, because the low capacity of the free options we use.
 
@@ -64,3 +64,8 @@ We will use hooks to build stateful components in the React frontend. It is reco
 
 #### Component library
 We use the component library Material-UI for building the React frontend. It comes with a CSS reset that helps with cross-browser compatability and the components are also cross-browser compatible. It is well documented and easy to use.
+
+### Backend
+
+#### Logging
+We use Sentry to handle and persist our error logs from the application running in production. Although Sentry registers a few "breadcrumbs" leading up to the error, we do not explicitly store any logs at a level lower than ERROR. Logging at lower levels such as DEBUG and TRACE can be written to standard out during development. We use Spring Boots default logging setup and Lombok's @Slf4j annotation to inject a logger to the classes where it is needed.
