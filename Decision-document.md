@@ -52,6 +52,11 @@ __REST API:__ The backend serves data to/from the database through a REST-API. T
 #### Storage
 We keep the source code on GitHub. It is well a known tool and also known by all members of the group. It is part of the course description.
 
+### CI/CD
+We are deploying the application to Azure Web App for Containers. The build process is automatic triggered by GitHub Actions when code is merged into the main branch. The application is deployed as a docker container to a Container registry which is automatically pulled and spun up as a Web App.
+
+There are also an Action handling pull requests into the dev branch. This action runs the unit tests, builds the project and runs a static analyzation through SonarCloud.
+
 ### Input validation
 
 #### Client side
