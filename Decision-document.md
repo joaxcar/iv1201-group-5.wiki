@@ -53,6 +53,17 @@ __REST API:__ The backend serves data to/from the database through a REST-API. T
 #### Storage
 We keep the source code on GitHub. It is well a known tool and also known by all members of the group. It is part of the course description.
 
+#### Testing
+All layers of the frontend should be automatically tested with JUnit.
+All layers of the backend must be tested. The tests should be written with JUnit. The tests should also be extensive and cover both the cases where an operation fails and where it succeeds.
+
+Any changes to the frontend should always be tested in at least the following browsers:
+
+- Edge version 88
+- Chrome version 88
+- Safari version 14
+- Firefox version 86
+
 ### CI/CD
 We are deploying the application to Azure Web App for Containers. The build process is automatic triggered by GitHub Actions when code is merged into the main branch. The application is deployed as a docker container to a Container registry which is automatically pulled and spun up as a Web App.
 
@@ -75,3 +86,6 @@ We use the component library Material-UI for building the React frontend. It com
 
 #### Logging
 We use Sentry to handle and persist our error logs from the application running in production. Although Sentry registers a few "breadcrumbs" leading up to the error, we do not explicitly store any logs at a level lower than ERROR. Logging at lower levels such as DEBUG and TRACE can be written to standard out during development. We use Spring Boots default logging setup and Lombok's @Slf4j annotation to inject a logger to the classes where it is needed.
+
+#### Transactions
+Transactions should begin in the service layer and end in the service layer, right after the method invocations in the integration layer has returned successfully. Any exception thrown during the transaction should roll it back. Spring Boot transaction management with the @Transactional annotation provides a default propagation behavior, where nested method invocations are all rolled back at errors. [Spring transaction REQUIRED vs REQUIRES_NEW : Rollback Transaction](https://stackoverflow.com/questions/13051204/spring-transaction-required-vs-requires-new-rollback-transaction)
