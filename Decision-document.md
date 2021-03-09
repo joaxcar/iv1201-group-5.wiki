@@ -35,17 +35,18 @@ __Video:__ Video meetings are held in Discord with Zoom as backup.
 
 ### Technology
 
-__Frontend:__ The framework used is React.js using regular Javascript. React is well documented and "battle proven". It also has a large community and a lot of the questions and problems that may arise during development have been solved before us. This is also the framework that the group has most existing knowledge in.
+__Frontend:__ The framework used is React.js using regular JavaScript. React is well documented and "battle proven". It also has a large community and a lot of the questions and problems that may arise during development have been solved before us. This is also the framework that the group has most existing knowledge in.
 
-__Backend:__ The framework used is Spring boot webMVC  because the groups existing knowledge, and it being a proven reliable technology. The database is  h2 temporarily until a real deployment environment is established. Spring data JPA is used to connect the Spring app to the database, because of the groups existing knowledge of the library. The lombok and modelmapper libraries are used to reduce boiler plate code. Eclipse is used as IDE because it's open source and free, it's got official tools for the spring framework and the groups existing knowledge. Maven is used as build tool because it's ease of use and the groups existing knowledge.
+__Backend:__ The framework used is Spring boot webMVC  because the groups existing knowledge, and it being a proven reliable technology. The database is  h2 temporarily until a real deployment environment is established. Spring data JPA is used to connect the Spring app to the database, because of the groups existing knowledge of the library. The Lombok and model mapper libraries are used to reduce boilerplate code. Eclipse is used as IDE because it's open source and free, it's got official tools for the spring framework and the groups existing knowledge. Maven is used as build tool because it's ease of use and the groups existing knowledge.
 
-__Deployment:__ The app will be deployed on Azure. This is because Azure is an established cloud service provider with generous free options(through github education you get $100 to spend in a year) and the groups existing knowledge.  
+__Deployment:__ The app will be deployed on Azure. This is because Azure is an established cloud service provider with generous free options(through GitHub education you get $100 to spend in a year) and the groups existing knowledge.  
 
 ### Program Architecture
+__Monolithic:__ The application will be created and deployed as a "monolith". This decision is based on the previous knowledge level of the group members and a focus on delivering a sound architecture. The scope of the application and the anticipated load does not suggest to us that a microservice architecture would give us sufficient improvements over a monolith in comparison to other improvements to the old system. 
 
-__Client side rendering(CSR):__ The app will be built using CSR. This is because the groups prior knowledge, and to get a more responsive site while browsing applications. It is also to reduce load on the cloud service, because the low capacity of the free options we use.
+__Client side rendering(CSR):__ The app will be built using CSR. This is because the groups prior knowledge, and to get a more responsive site while browsing applications. It is also to reduce load on the cloud service, because of the low capacity of the free options we use.
 
-__REST API:__ The backend serves data to/from the database through a REST-API. This is because of prior knowledge in the group, and also because it gives higher credit on the course.
+__REST API:__ The backend serves data to/from the database through a REST-API. This opens up for multiple frontends to be created and makes the application easier to expand. We have also taken in consideration prior knowledge in the group, and also because it gives higher credit on the course.
 
 ### Code
 
@@ -60,7 +61,7 @@ There are also an Action handling pull requests into the dev branch. This action
 ### Input validation
 
 #### Client side
-Client side validation of user input should be done with the validation library React Hook Form and yup should be used as schema builder. There are many other alternatives to form validation libraries, but this combination is chosen for it's percieved ease of use.
+Client side validation of user input should be done with the validation library React Hook Form and yup should be used as schema builder. There are many other alternatives to form validation libraries, but this combination is chosen for it's perceived ease of use.
 
 ### Frontend
 
@@ -68,7 +69,7 @@ Client side validation of user input should be done with the validation library 
 We will use hooks to build stateful components in the React frontend. It is recommended from the creators of React to use hooks instead of classes in new components. We are building the whole application from scratch.
 
 #### Component library
-We use the component library Material-UI for building the React frontend. It comes with a CSS reset that helps with cross-browser compatability and the components are also cross-browser compatible. It is well documented and easy to use.
+We use the component library Material-UI for building the React frontend. It comes with a CSS reset that helps with cross-browser compatibility and the components are also cross-browser compatible. It is well documented and easy to use.
 
 ### Backend
 
