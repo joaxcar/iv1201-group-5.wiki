@@ -37,9 +37,23 @@ __Video:__ Video meetings are held in Discord with Zoom as backup.
 
 __Frontend:__ The framework used is React.js using regular JavaScript. React is well documented and "battle proven". It also has a large community and a lot of the questions and problems that may arise during development have been solved before us. This is also the framework that the group has most existing knowledge in.
 
-__Backend:__ The framework used is Spring boot webMVC  because the groups existing knowledge, and it being a proven reliable technology. The database is  h2 temporarily until a real deployment environment is established. Spring data JPA is used to connect the Spring app to the database, because of the groups existing knowledge of the library. The Lombok and model mapper libraries are used to reduce boilerplate code. Eclipse is used as IDE because it's open source and free, it's got official tools for the spring framework and the groups existing knowledge. Maven is used as build tool because it's ease of use and the groups existing knowledge.
+__Backend:__ 
 
-__Deployment:__ The app will be deployed on Azure. This is because Azure is an established cloud service provider with generous free options(through GitHub education you get $100 to spend in a year) and the groups existing knowledge.  
+* The framework used is Spring boot webMVC  because the groups existing knowledge, and it being a proven reliable technology. The database is a h2 in memory database for development and a Azure SQL for production.
+* Spring data JPA is used to connect the Spring app to the database, because of the groups existing knowledge of the library.
+* The Lombok libraries are used to reduce boilerplate code in creation of DTOs and entities.
+* Eclipse is used as IDE because it's open source and free, it's got official tools for the spring framework and the groups existing knowledge.
+* Maven is used as build tool because it's ease of use and the groups existing knowledge.
+
+__Deployment:__
+
+The app will is deployed on Azure cloud platform. This is because Azure is an established cloud service provider with generous free options(through GitHub education you get $100 to spend in a year) and the groups existing knowledge. We use
+
+* Azure Web Application for Docker Containers - for application deployment
+* Azure SQL Databse - for data storage
+* Azure Container Repository - for container image storage
+* GitHub - for source code storage and version control
+* GitHub Acitons - for building testing and packaging as docker image, which is also sent of to our Azure repo
 
 ### Program Architecture
 __Monolithic:__ The application will be created and deployed as a "monolith". This decision is based on the previous knowledge level of the group members and a focus on delivering a sound architecture. The scope of the application and the anticipated load does not suggest to us that a microservice architecture would give us sufficient improvements over a monolith in comparison to other improvements to the old system. 
@@ -89,3 +103,6 @@ We use Sentry to handle and persist our error logs from the application running 
 
 #### Transactions
 Transactions should begin in the service layer and end in the service layer, right after the method invocations in the integration layer has returned successfully. Any exception thrown during the transaction should roll it back. Spring Boot transaction management with the @Transactional annotation provides a default propagation behavior, where nested method invocations are all rolled back at errors. [Spring transaction REQUIRED vs REQUIRES_NEW : Rollback Transaction](https://stackoverflow.com/questions/13051204/spring-transaction-required-vs-requires-new-rollback-transaction)
+
+### Data migration
+We use Azure SQL database for our data storage. The old database is imported into a schema by a dump and load script. The data is then migrated to a new schema by a SQL transaction script. In this script we also handle missing or malformed data.
