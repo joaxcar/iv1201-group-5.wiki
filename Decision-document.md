@@ -108,7 +108,7 @@ We use Sentry to handle and persist our error logs from the application running 
 Transactions should begin in the service layer and end in the service layer, right after the method invocations in the integration layer has returned successfully. Any exception thrown during the transaction should roll it back. Spring Boot transaction management with the @Transactional annotation provides a default propagation behavior, where nested method invocations are all rolled back at errors. [Spring transaction REQUIRED vs REQUIRES_NEW : Rollback Transaction](https://stackoverflow.com/questions/13051204/spring-transaction-required-vs-requires-new-rollback-transaction)
 
 #### Exception handling
-
+Exceptions are handled in a class using the @ControllerAdvice annotation. The methods for handling specific exceptions use the @ExceptionHandler annotation. All exceptions handled are logged. Exceptions that the client needs to know about gets their custom handler method and response e.g. controller layer validation errors. All other exceptions thrown are caught and return a 500 error to the client. 
 
 #### Testing
 Testing should be done with in-container testing with an in memory database. The Junit 5 framework is used for testing. Tests should test sending mocked requests all the way down to the database and validate that the response is correct. These test should happen for all possible functions in the controller, service and integration layer. A minimum of 80% code coverage must be achieved by the tests.
