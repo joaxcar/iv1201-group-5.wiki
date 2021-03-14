@@ -88,6 +88,9 @@ There are also an Action handling pull requests into the dev branch. This action
 #### Client side
 Client side validation of user input should be done with the validation library React Hook Form and yup should be used as schema builder. There are many other alternatives to form validation libraries, but this combination is chosen for it's perceived ease of use.
 
+#### Backend
+Backend validation happens in the controller(view) and integration layer. The validation is done through Java's validation annotations on fields in classes representing request objects and database entities.
+
 ### Frontend
 
 #### Stateful components
