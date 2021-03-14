@@ -89,7 +89,7 @@ There are also an Action handling pull requests into the dev branch. This action
 Client side validation of user input should be done with the validation library React Hook Form and yup should be used as schema builder. There are many other alternatives to form validation libraries, but this combination is chosen for it's perceived ease of use.
 
 #### Backend
-Backend validation happens in the controller(view) and integration layer. The validation is done through Java's validation annotations on fields in classes representing request objects and database entities.
+Backend validation happens in the controller("view") and integration layer. The validation is done through Java's validation annotations e.g. @NotNull, @NotEmpty and @Validated. Fields in classes representing request mapping objects and database entities are validated.
 
 ### Frontend
 
@@ -106,6 +106,12 @@ We use Sentry to handle and persist our error logs from the application running 
 
 #### Transactions
 Transactions should begin in the service layer and end in the service layer, right after the method invocations in the integration layer has returned successfully. Any exception thrown during the transaction should roll it back. Spring Boot transaction management with the @Transactional annotation provides a default propagation behavior, where nested method invocations are all rolled back at errors. [Spring transaction REQUIRED vs REQUIRES_NEW : Rollback Transaction](https://stackoverflow.com/questions/13051204/spring-transaction-required-vs-requires-new-rollback-transaction)
+
+#### Exception handling
+
+
+#### Testing
+Testing should be done with in-container testing with an in memory database. The Junit 5 framework is used for testing. Tests should test sending mocked requests all the way down to the database and validate that the response is correct. These test should happen for all possible functions in the controller, service and integration layer. A minimum of 80% code coverage must be achieved by the tests.
 
 ### Data migration
 We use Azure SQL database for our data storage. The old database is imported into a schema by a dump and load script. The data is then migrated to a new schema by a SQL transaction script. In this script we also handle missing or malformed data.
